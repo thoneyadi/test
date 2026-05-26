@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            transition: 0.4s;
+        }
+
+        .bg-pink {
+            background-color: palevioletred
+        }
+
+        .navbar-brand:hover {
+            background-color: pink;
+            transform: scale(1.2);
+        }
+
+        .profile-img {
+            width: 300px;
+
+            border-radius: 50%;
+            border: 6px solid #ff69b4;
+            box-shadow: 0 0 30px pink;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.2);
+        }
+
+        .text-pink {
+            color: palevioletred;
+        }
+
+        .btn:hover {
+            background-color: #ff69b4;
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="float-md-end">
+        <script src="MyPersonalPortfolio.js"></script>
+        <nav class="navbar navbar-expand-lg bg-pink fixed-top ">
+            <div class="container-fluid">
+                <a class="navbar-brand text-white" href="#">Thone’s Portfolio<img src="rabbit.png" width="20"
+                        height="20"></a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="navbar-brand text-white" href="#Home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a class="navbar-brand text-white" href="#About" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item"><a class="navbar-brand text-white" href="#Skills" class="nav-link">Skills</a>
+                    </li>
+                    <li class="nav-item"><a class="navbar-brand text-white" href="#Contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <section id="Home">
+            <div class="container">
+                <div class="row align-items-center ">
+                    <div class="col-md-6 text-center text-md-start ">
+                        <h3>Hello I'm</h3>
+                        <h1 class="  display-3 fw-bold  text-pink ">Thone Yadi</h1>
+                        <h3 class="lead">Frontend Developer Beginner</h3>
+                        <button onclick="showMessage()" class="btn btn-info btn-lg bg-pink">Hire Me</button>
+
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="profile.jpg" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="About">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5 text-center">
+                        <div class="about-image-box">
+                            <img src="aboutme.jpg" class="img-fluid about-image">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <span>About Me 🌸</span>
+
+
+                        <h1 class="  display-3 fw-bold  text-pink ">Creative Frontend Developer</h1>
+                        <p>Hello 💕 I'm Thone Yadi, a passionate beginner frontend developer who loves creating
+                            beautiful,
+                            modern and
+                            responsive websites.</p>
+                        <p>I enjoy working with HTML, CSS, JavaScript and Bootstrap to design elegant user interfaces
+                            and
+                            interactive
+                            websites ✨</p>
+
+                    </div>
+                </div>
+            </div>
+        </section><br>
+
+        <section id="Skills">
+            <div class="text-center mb-5">
+                <span>My Skills✨</span>
+                <h1 class=" display-3 fw-bold  text-pink"> What I Can Do</h1>
+                <p>Technologies and tools I am learning 💕</p>
+            </div>
+            <div class="row align-items-center skill-box text-center">
+                <div class="col-lg-3">
+                    <h1>🌸</h1>
+                    <h1>HTML</h1>
+                    <p>Building structured and semantic webpages.</p>
+                </div>
+                <div class="col-md-3">
+                    <h1>🎀</h1>
+                    <h1>CSS</h1>
+                    <p>Creating beautiful and responsive designs.</p>
+                </div>
+                <div class="col-md-3">
+                    <h1>💻</h1>
+                    <h1>JavaScript</h1>
+                    <p>Making websites interactive and dynamic.</p>
+                </div>
+                <div class="col-md-3">
+                    <h1>💖</h1>
+                    <h1>Bootstrap</h1>
+                    <p>Designing modern websites faster and easier.</p>
+                </div>
+            </div>
+        </section><br>
+
+        <section id="Contact">
+            <div class="text-center mb-5">
+                <span>Contact Me 💌</span>
+                <h1 class=" display-3 fw-bold  text-pink">Let's Work Together</h1>
+                <p>Feel free to send me a message anytime ✨</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="contact-box">
+                        <form>
+                            <div class="mb-3"><input type="text" id="name" placeholder="Your Name" class="form-control">
+                            </div><br>
+                            <div class="mb-3"><input type="email" id="email" placeholder="Your Email"
+                                    class="form-control"></div><br>
+                            <div class="mb-3"><textarea id="message" placeholder="Your Message"
+                                    class="form-control mb-4" rows="6"></textarea> </div><br>
+                            <div class="mb-3"><button type="submit" class="btn contact-btn w-100"
+                                    onclick="sendMessage()">Send Message 💖</button></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-pink text-center text-white p-3">
+            <p>
+                © 2026 Thone Portfolio
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>
